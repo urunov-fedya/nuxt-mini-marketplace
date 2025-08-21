@@ -1,0 +1,16 @@
+{
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "@widgets": ["./src/widgets"],
+      "@entities": ["./src/entities"],
+      "@features": ["./src/features"],
+      "@shared": ["./src/shared"],
+      "@types": ["./src/shared/types"],
+      "@ui": ["./src/shared/ui"],
+      "@assets/*": ["./src/shared/assets/*"]
+    }
+  }
+}

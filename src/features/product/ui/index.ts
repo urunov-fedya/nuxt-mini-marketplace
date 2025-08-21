@@ -1,0 +1,6 @@
+export { default as ProductList } from './product-list.vue'
+export { default as ProductFilter } from './product-filter.vue'
+export { default as ProductSlider } from './product-slider.vue'
+export { default as ProductPagination } from './product-pagination.vue'
+export { default as CartProductList } from './cart-product-list.vue'
+export { default as CartProductForm } from './cart-product-form.vue'
